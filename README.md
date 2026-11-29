@@ -19,8 +19,7 @@ Run the portable tests with `python3 -m unittest discover -s tests -v`. See each
 | 11 | Edge fallback | reference/scaffold | hardware manifest + raw benchmark |
 | 12 | Serving benchmark teardown | reference/scaffold | hardware manifest + raw benchmark |
 
-## Reproducibility contract
-Publish warm-up count, prompt/output distributions, concurrency, quantiles, seeds, power mode, clocks, driver/CUDA/runtime versions and raw measurements. Compare equal quality constraints. A diagram or a synthetic simulator is not a performance result.
+## Reproducibility contractPublish warm-up count, prompt/output distributions, concurrency, quantiles, seeds, power mode, clocks, driver/CUDA/runtime versions and raw measurements. Compare equal quality constraints. A diagram or a synthetic simulator is not a performance result.
 
 
 ## Choose a project by constraint
@@ -64,4 +63,4 @@ Projects 04, 09 and 10 can produce useful correctness and economics evidence wit
 
 ## Contact
 
-Arifa Khan · frontierstack@proton.me
+ frontierstack@proton.me
